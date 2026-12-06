@@ -24,6 +24,24 @@ window.PORTAFOLIO = {
   },
 
   trabajos: [
+     {
+    titulo: "Mesa de Regalos 2",
+    rol: "Lead Edición Online",
+    anio: "Próximamente",
+  detalle: "Director Noé Santillán-López, Cines y Disney+",
+    categorias: ["online"],
+    video: "https://www.youtube.com/watch?v=37UFgt2oUKs",
+    portada: ""
+  },
+     {
+    titulo: "Somos Así",
+    rol: "Edición Online",
+    anio: "2026",
+    detalle: "Serie,Disney+, Luzu Tv",
+    categorias: ["online"],
+    video: "https://www.youtube.com/watch?v=JHnbTfXbEKY",
+    portada: ""
+  },
     {
     titulo: "Gutierrez is mai neim",
     rol: "Edición Online",
