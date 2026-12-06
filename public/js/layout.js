@@ -13,7 +13,7 @@
 (function () {
 
   // ---------- CONFIGURACIÓN ----------
-  const CONTACT_EMAIL = 'produccionesmajagua@gmail.com';
+  const CONTACT_EMAIL = 'info@majaguaproducciones.com';
   const CONTACT_SUBJECT = 'Consulta desde la web';
   const GOATCOUNTER_CODE = '';   // ej: 'majagua'. Vacío = analytics apagado.
   const MAX_DEPTH = 400;         // metros que marca el medidor al llegar al fondo
