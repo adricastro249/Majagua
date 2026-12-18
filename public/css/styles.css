@@ -234,6 +234,7 @@ p { margin: 0; }
 .tool-list span { color: var(--espuma-2); font-size: var(--t-sm); }
 .tools-custom { margin-top: 32px; color: var(--espuma-2); }
 .tools-custom a { color: var(--linterna); font-weight: 600; }
+.tools-custom a.btn-light { color: var(--tinta); }
 
 /* Clientes */
 .logos { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 24px clamp(20px, 4vw, 48px); }

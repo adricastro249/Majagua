@@ -80,6 +80,7 @@
       <ul id="menu" class="menu">
         ${a('index.html#hacemos', 'Qué hacemos')}
         ${a('index.html#nosotras', 'Nosotras')}
+        ${a('proyectos.html', 'Proyectos')}
         ${a('portfolio-web.html', 'Desarrollo web')}
         ${a('tools.html', 'Tools')}
         <li><a class="nav-cta" href="#contacto">Contacto</a></li>
